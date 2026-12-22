@@ -1,0 +1,30 @@
+{
+  "name": "lumier-cutguard",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Deterministic timeline verifier, visual revision diff, and auto-repair workbench for Lumier schemaVersion 4 multi-track cuts and Lumi/MCP edits.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "check": "tsx src/cli/cutguard.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8"
+  }
+}

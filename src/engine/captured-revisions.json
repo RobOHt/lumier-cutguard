@@ -1,0 +1,1495 @@
+{
+  "r1": {
+    "revision_number": 1,
+    "schema_version": 4,
+    "document_hash": "3bff2d10371d890d466e3eb91922acb506afe26f239cc717cb7c57c3fc7bf37e",
+    "source": "lumi",
+    "created_at": "2026-12-22T19:27:48.580Z",
+    "document": {
+      "assetRefs": [
+        "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+        "01a29f39-65cb-717d-8839-e64ae73b756c",
+        "01a29f39-660e-7389-a0cb-7efb807ad4eb"
+      ],
+      "compositions": {},
+      "items": {
+        "c101": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c101",
+          "linkedGroupId": "lg1",
+          "name": "Shot 1: Espresso Pull",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 5000000,
+          "sourceIn": 0,
+          "timelineDuration": 5000000,
+          "timelineStart": 0,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c102": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": 0,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c102",
+          "linkedGroupId": "lg1",
+          "name": "Shot 1: Espresso Pull \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 5000000,
+          "sourceIn": 0,
+          "timelineDuration": 5000000,
+          "timelineStart": 0,
+          "trackId": "A1",
+          "type": "audio"
+        },
+        "c103": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c103",
+          "linkedGroupId": "lg2",
+          "name": "Shot 2: Morning Counter",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 5000000,
+          "sourceIn": 0,
+          "timelineDuration": 5000000,
+          "timelineStart": 5000000,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c104": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": 0,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c104",
+          "linkedGroupId": "lg2",
+          "name": "Shot 2: Morning Counter \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 5000000,
+          "sourceIn": 0,
+          "timelineDuration": 5000000,
+          "timelineStart": 5000000,
+          "trackId": "A1",
+          "type": "audio"
+        },
+        "c105": {
+          "assetId": "01a29f39-660e-7389-a0cb-7efb807ad4eb",
+          "audio": {
+            "fadeIn": 500000,
+            "fadeOut": 1000000,
+            "gainDb": {
+              "default": -6,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 10.031
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c105",
+          "name": "Lo-Fi Background Music",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 10000000,
+          "sourceIn": 0,
+          "timelineDuration": 10000000,
+          "timelineStart": 0,
+          "trackId": "A2",
+          "type": "audio"
+        },
+        "c106": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "FRESHLY PULLED",
+              "size": 5,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s1",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c106",
+          "name": "FRESHLY PULLED",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "FRESHLY PULLED",
+            "fontFamily": "Inter",
+            "fontSize": 96,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 4400000,
+          "timelineStart": 300000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1670.4,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        },
+        "c107": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "STEAM & BRICK\nTORONTO",
+              "size": 4.2,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s2",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c107",
+          "name": "STEAM & BRICK \u00b7 TORONTO",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "STEAM & BRICK\nTORONTO",
+            "fontFamily": "Inter",
+            "fontSize": 81,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 4400000,
+          "timelineStart": 5300000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1670.4,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        }
+      },
+      "markers": [],
+      "metadata": {
+        "createdAt": "2026-12-22T19:27:14.791Z",
+        "updatedAt": "2026-12-22T19:27:41.793Z"
+      },
+      "projectId": "511bf71f-7f9f-40c2-aa4d-03b6613d213b",
+      "schemaVersion": 4,
+      "sequence": {
+        "id": "sequence_main",
+        "name": "Main Sequence",
+        "settings": {
+          "backgroundColor": "#000000",
+          "colorSpace": "rec709",
+          "duration": 10000000,
+          "fps": {
+            "denominator": 1,
+            "numerator": 24
+          },
+          "height": 1920,
+          "sampleRate": 48000,
+          "timebase": 1000000,
+          "width": 1080
+        },
+        "trackOrder": [
+          "F1",
+          "V1",
+          "A1",
+          "A2"
+        ]
+      },
+      "tracks": {
+        "A1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A1",
+          "itemIds": [
+            "c102",
+            "c104"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "audio"
+        },
+        "A2": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A2",
+          "itemIds": [
+            "c105"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "2",
+          "solo": false,
+          "type": "audio"
+        },
+        "F1": {
+          "editor": {
+            "kind": "fx"
+          },
+          "enabled": true,
+          "hidden": false,
+          "id": "F1",
+          "itemIds": [
+            "c106",
+            "c107"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        },
+        "V1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "V1",
+          "itemIds": [
+            "c101",
+            "c103"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        }
+      },
+      "transitions": [
+        {
+          "alignment": "center",
+          "cutTime": 5000000,
+          "duration": 400000,
+          "fromItemId": "c101",
+          "id": "c101__c103",
+          "toItemId": "c103",
+          "trackId": "V1",
+          "type": "crossDissolve"
+        }
+      ]
+    }
+  },
+  "r2": {
+    "revision_number": 2,
+    "schema_version": 4,
+    "document_hash": "d687b89b69f446e08a346d8799df30a5c8335fe49a52f5823db819c1ef7be039",
+    "source": "lumi",
+    "created_at": "2026-12-22T19:29:26.787Z",
+    "document": {
+      "assetRefs": [
+        "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+        "01a29f39-65cb-717d-8839-e64ae73b756c",
+        "01a29f39-660e-7389-a0cb-7efb807ad4eb"
+      ],
+      "compositions": {},
+      "items": {
+        "c101": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "editor": {
+            "sourceDur": 5.034,
+            "transKind": {
+              "in": "Dip to black"
+            }
+          },
+          "effects": [],
+          "enabled": true,
+          "fadeIn": 300000,
+          "id": "c101",
+          "linkedGroupId": "lg1",
+          "name": "Shot 1: Espresso Pull",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 3500000,
+          "sourceIn": 0,
+          "timelineDuration": 3500000,
+          "timelineStart": 0,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c102": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": -14,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c102",
+          "linkedGroupId": "lg1",
+          "name": "Shot 1: Espresso Pull \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 3500000,
+          "sourceIn": 0,
+          "timelineDuration": 3500000,
+          "timelineStart": 0,
+          "trackId": "A1",
+          "type": "audio"
+        },
+        "c103": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c103",
+          "linkedGroupId": "lg2",
+          "name": "Shot 2: Morning Counter",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 4000000,
+          "sourceIn": 0,
+          "timelineDuration": 4000000,
+          "timelineStart": 3500000,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c104": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": -14,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c104",
+          "linkedGroupId": "lg2",
+          "name": "Shot 2: Morning Counter \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 4000000,
+          "sourceIn": 0,
+          "timelineDuration": 4000000,
+          "timelineStart": 3500000,
+          "trackId": "A1",
+          "type": "audio"
+        },
+        "c105": {
+          "assetId": "01a29f39-660e-7389-a0cb-7efb807ad4eb",
+          "audio": {
+            "fadeIn": 500000,
+            "fadeOut": 1000000,
+            "gainDb": {
+              "default": -6,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 10.031
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c105",
+          "name": "Lo-Fi Background Music",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 7500000,
+          "sourceIn": 0,
+          "timelineDuration": 7500000,
+          "timelineStart": 0,
+          "trackId": "A2",
+          "type": "audio"
+        },
+        "c106": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "FRESHLY PULLED",
+              "size": 5,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s1",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c106",
+          "name": "FRESHLY PULLED",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "FRESHLY PULLED",
+            "fontFamily": "Inter",
+            "fontSize": 96,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 2900000,
+          "timelineStart": 300000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1344,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        },
+        "c107": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "STEAM & BRICK\nTORONTO",
+              "size": 4.2,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s2",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c107",
+          "name": "STEAM & BRICK \u00b7 TORONTO",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "STEAM & BRICK\nTORONTO",
+            "fontFamily": "Inter",
+            "fontSize": 81,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 3400000,
+          "timelineStart": 3800000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1344,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        }
+      },
+      "markers": [],
+      "metadata": {
+        "createdAt": "2026-12-22T19:27:14.791Z",
+        "updatedAt": "2026-12-22T19:29:17.315Z"
+      },
+      "projectId": "511bf71f-7f9f-40c2-aa4d-03b6613d213b",
+      "schemaVersion": 4,
+      "sequence": {
+        "id": "sequence_main",
+        "name": "Main Sequence",
+        "settings": {
+          "backgroundColor": "#000000",
+          "colorSpace": "rec709",
+          "duration": 7500000,
+          "fps": {
+            "denominator": 1,
+            "numerator": 24
+          },
+          "height": 1920,
+          "sampleRate": 48000,
+          "timebase": 1000000,
+          "width": 1080
+        },
+        "trackOrder": [
+          "F1",
+          "V1",
+          "A1",
+          "A2"
+        ]
+      },
+      "tracks": {
+        "A1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A1",
+          "itemIds": [
+            "c102",
+            "c104"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "audio"
+        },
+        "A2": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A2",
+          "itemIds": [
+            "c105"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "2",
+          "solo": false,
+          "type": "audio"
+        },
+        "F1": {
+          "editor": {
+            "kind": "fx"
+          },
+          "enabled": true,
+          "hidden": false,
+          "id": "F1",
+          "itemIds": [
+            "c106",
+            "c107"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        },
+        "V1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "V1",
+          "itemIds": [
+            "c101",
+            "c103"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        }
+      },
+      "transitions": [
+        {
+          "alignment": "center",
+          "cutTime": 3500000,
+          "duration": 400000,
+          "fromItemId": "c101",
+          "id": "c101__c103",
+          "toItemId": "c103",
+          "trackId": "V1",
+          "type": "crossDissolve"
+        }
+      ]
+    }
+  },
+  "r3": {
+    "revision_number": 3,
+    "schema_version": 4,
+    "document_hash": "f6bc5567407f59e9ca407af9a3bd3f2a3a7664c1f776c4823caba1050fb2c5e8",
+    "source": "lumi",
+    "created_at": "2026-12-22T19:31:22.449Z",
+    "document": {
+      "assetRefs": [
+        "01a29f39-65cb-717d-8839-e64ae73b756c",
+        "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+        "01a29f39-660e-7389-a0cb-7efb807ad4eb"
+      ],
+      "compositions": {},
+      "items": {
+        "c101": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c101",
+          "name": "Shot 1: Espresso Pull",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 3500000,
+          "sourceIn": 0,
+          "timelineDuration": 3500000,
+          "timelineStart": 4000000,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c102": {
+          "assetId": "01a29f39-6587-7e49-8cdf-bd0e00830e18",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": -14,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c102",
+          "name": "Shot 1: Espresso Pull \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 3500000,
+          "sourceIn": 0,
+          "timelineDuration": 3500000,
+          "timelineStart": 4000000,
+          "trackId": "A3",
+          "type": "audio"
+        },
+        "c103": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "editor": {
+            "sourceDur": 5.034,
+            "transKind": {
+              "in": "Dip to black"
+            }
+          },
+          "effects": [],
+          "enabled": true,
+          "fadeIn": 300000,
+          "id": "c103",
+          "name": "Shot 2: Morning Counter",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 4000000,
+          "sourceIn": 0,
+          "timelineDuration": 4000000,
+          "timelineStart": 0,
+          "trackId": "V1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 960,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "video"
+        },
+        "c104": {
+          "assetId": "01a29f39-65cb-717d-8839-e64ae73b756c",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 600000,
+            "gainDb": {
+              "default": -14,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 5.034
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c104",
+          "name": "Shot 2: Morning Counter \u00b7 Audio",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 4600000,
+          "sourceIn": 0,
+          "timelineDuration": 4600000,
+          "timelineStart": 0,
+          "trackId": "A1",
+          "type": "audio"
+        },
+        "c105": {
+          "assetId": "01a29f39-660e-7389-a0cb-7efb807ad4eb",
+          "audio": {
+            "fadeIn": 500000,
+            "fadeOut": 0,
+            "gainDb": {
+              "default": -6,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 10.031
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c105",
+          "name": "Lo-Fi Background Music",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 4000000,
+          "sourceIn": 0,
+          "timelineDuration": 4000000,
+          "timelineStart": 0,
+          "trackId": "A2",
+          "type": "audio"
+        },
+        "c106": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "FRESHLY PULLED",
+              "size": 5,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s1",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c106",
+          "name": "FRESHLY PULLED",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "FRESHLY PULLED",
+            "fontFamily": "Inter",
+            "fontSize": 96,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 2900000,
+          "timelineStart": 4300000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1344,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        },
+        "c107": {
+          "editor": {
+            "text": {
+              "casing": "As typed",
+              "content": "STEAM & BRICK\nTORONTO",
+              "size": 4.2,
+              "tracking": 0
+            }
+          },
+          "effects": [
+            {
+              "enabled": true,
+              "id": "fx-s2",
+              "parameters": {
+                "blur": 100,
+                "color": "#000000",
+                "offsetX": 0,
+                "offsetY": 38.4,
+                "opacity": 0.75
+              },
+              "type": "dropShadow",
+              "version": 1
+            }
+          ],
+          "enabled": true,
+          "id": "c107",
+          "name": "STEAM & BRICK \u00b7 TORONTO",
+          "text": {
+            "alignment": "center",
+            "backgroundColor": null,
+            "color": "#f5f3ef",
+            "content": "STEAM & BRICK\nTORONTO",
+            "fontFamily": "Inter",
+            "fontSize": 81,
+            "fontWeight": 400,
+            "letterSpacing": 0,
+            "lineHeight": 1.15
+          },
+          "timelineDuration": 3400000,
+          "timelineStart": 300000,
+          "trackId": "F1",
+          "transform": {
+            "anchor": {
+              "x": 0.5,
+              "y": 0.5
+            },
+            "opacity": {
+              "default": 1,
+              "keyframes": []
+            },
+            "position": {
+              "x": {
+                "default": 540,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1344,
+                "keyframes": []
+              }
+            },
+            "rotation": {
+              "default": 0,
+              "keyframes": []
+            },
+            "scale": {
+              "x": {
+                "default": 1,
+                "keyframes": []
+              },
+              "y": {
+                "default": 1,
+                "keyframes": []
+              }
+            }
+          },
+          "type": "text"
+        },
+        "c108": {
+          "assetId": "01a29f39-660e-7389-a0cb-7efb807ad4eb",
+          "audio": {
+            "fadeIn": 0,
+            "fadeOut": 1000000,
+            "gainDb": {
+              "default": -12,
+              "keyframes": []
+            },
+            "pan": {
+              "default": 0,
+              "keyframes": []
+            }
+          },
+          "editor": {
+            "sourceDur": 10.031
+          },
+          "effects": [],
+          "enabled": true,
+          "id": "c108",
+          "name": "Lo-Fi Background Music",
+          "playbackRate": {
+            "denominator": 100000,
+            "numerator": 100000
+          },
+          "sourceDuration": 3500000,
+          "sourceIn": 4000000,
+          "timelineDuration": 3500000,
+          "timelineStart": 4000000,
+          "trackId": "A2",
+          "type": "audio"
+        }
+      },
+      "markers": [],
+      "metadata": {
+        "createdAt": "2026-12-22T19:27:14.791Z",
+        "updatedAt": "2026-12-22T19:31:14.976Z"
+      },
+      "projectId": "511bf71f-7f9f-40c2-aa4d-03b6613d213b",
+      "schemaVersion": 4,
+      "sequence": {
+        "id": "sequence_main",
+        "name": "Main Sequence",
+        "settings": {
+          "backgroundColor": "#000000",
+          "colorSpace": "rec709",
+          "duration": 7500000,
+          "fps": {
+            "denominator": 1,
+            "numerator": 24
+          },
+          "height": 1920,
+          "sampleRate": 48000,
+          "timebase": 1000000,
+          "width": 1080
+        },
+        "trackOrder": [
+          "F1",
+          "V1",
+          "A1",
+          "A2",
+          "A3"
+        ]
+      },
+      "tracks": {
+        "A1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A1",
+          "itemIds": [
+            "c104"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "audio"
+        },
+        "A2": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A2",
+          "itemIds": [
+            "c105",
+            "c108"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "2",
+          "solo": false,
+          "type": "audio"
+        },
+        "A3": {
+          "enabled": true,
+          "hidden": false,
+          "id": "A3",
+          "itemIds": [
+            "c102"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "3",
+          "solo": false,
+          "type": "audio"
+        },
+        "F1": {
+          "editor": {
+            "kind": "fx"
+          },
+          "enabled": true,
+          "hidden": false,
+          "id": "F1",
+          "itemIds": [
+            "c107",
+            "c106"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        },
+        "V1": {
+          "enabled": true,
+          "hidden": false,
+          "id": "V1",
+          "itemIds": [
+            "c103",
+            "c101"
+          ],
+          "locked": false,
+          "muted": false,
+          "name": "1",
+          "solo": false,
+          "type": "video"
+        }
+      },
+      "transitions": [
+        {
+          "alignment": "center",
+          "cutTime": 4000000,
+          "duration": 400000,
+          "fromItemId": "c103",
+          "id": "c103__c101",
+          "toItemId": "c101",
+          "trackId": "V1",
+          "type": "crossDissolve"
+        }
+      ]
+    }
+  }
+}
