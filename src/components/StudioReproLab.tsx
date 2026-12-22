@@ -30,22 +30,23 @@ const Explore422Simulator: React.FC = () => {
   const [mode, setMode] = useState<SimMode>('buggy');
   const [activeTab, setActiveTab] = useState<'featured' | 'trending' | 'latest'>('featured');
 
-  const isBuggyFeatured = mode === 'buggy' && activeTab === 'featured';
+  const isBuggyInvalid = mode === 'buggy' && (activeTab === 'featured' || activeTab === 'latest');
+  const fixedSort = activeTab === 'latest' ? 'new' : 'trending';
   const requestUrl =
-    activeTab === 'featured'
-      ? mode === 'buggy'
-        ? '/api/v1/explore?sort=featured&limit=24'
-        : '/api/v1/explore?sort=trending&curated=true&limit=24'
-      : `/api/v1/explore?sort=${activeTab}&limit=24`;
+    mode === 'buggy'
+      ? `/api/v1/gallery/posts?sort=${activeTab}&limit=30`
+      : `/api/v1/gallery/posts?sort=${fixedSort}&limit=30`;
 
-  const statusCode = isBuggyFeatured ? 422 : 200;
-  const responseJson = isBuggyFeatured
+  const statusCode = isBuggyInvalid ? 422 : 200;
+  const responseJson = isBuggyInvalid
     ? JSON.stringify(
         {
           error: {
             code: 'invalid_request',
-            message:
-              "Invalid query parameter 'sort': expected one of ['trending', 'latest'], received 'featured'",
+            message: 'Request validation failed',
+            details: {
+              fields: ['sort must be one of the following values: trending, new'],
+            },
           },
         },
         null,
@@ -53,13 +54,11 @@ const Explore422Simulator: React.FC = () => {
       )
     : JSON.stringify(
         {
-          sort: activeTab === 'featured' ? 'trending' : activeTab,
-          curated: activeTab === 'featured',
-          items: [
-            { id: 'proj_91a', title: 'Steam & Brick Espresso Reel', durationSec: 7.5 },
-            { id: 'proj_44c', title: 'Midnight Ramen Neon Cut', durationSec: 12.0 },
+          data: [
+            { id: 'post_91a', title: 'Steam & Brick Espresso Reel', durationSec: 7.5 },
+            { id: 'post_44c', title: 'Midnight Ramen Neon Cut', durationSec: 12.0 },
           ],
-          total: 24,
+          page: { next_cursor: null },
         },
         null,
         2
@@ -124,7 +123,7 @@ const Explore422Simulator: React.FC = () => {
               borderRadius: 5,
               background: '#121218',
               border: '1px solid var(--border)',
-              color: isBuggyFeatured ? '#fca5a5' : '#6ee7b7',
+              color: isBuggyInvalid ? '#fca5a5' : '#6ee7b7',
             }}
           >
             {requestUrl}
@@ -141,8 +140,8 @@ const Explore422Simulator: React.FC = () => {
           style={{
             borderRadius: 8,
             padding: 12,
-            border: `1px solid ${isBuggyFeatured ? 'rgba(248,113,113,0.35)' : 'rgba(52,211,153,0.3)'}`,
-            background: isBuggyFeatured ? 'rgba(248,113,113,0.06)' : 'rgba(52,211,153,0.05)',
+            border: `1px solid ${isBuggyInvalid ? 'rgba(248,113,113,0.35)' : 'rgba(52,211,153,0.3)'}`,
+            background: isBuggyInvalid ? 'rgba(248,113,113,0.06)' : 'rgba(52,211,153,0.05)',
             display: 'flex',
             flexDirection: 'column',
             justifyContent: 'center',
@@ -150,16 +149,18 @@ const Explore422Simulator: React.FC = () => {
           }}
         >
           <span className="kpi-label">Simulated Explore Feed UI</span>
-          {isBuggyFeatured ? (
+          {isBuggyInvalid ? (
             <div style={{ display: 'flex', alignItems: 'center', gap: 8, color: '#fecaca', fontSize: 12.5 }}>
               <AlertOctagon size={15} color="#f87171" />
-              <span>Empty feed error — Featured tab fails immediately on default mount.</span>
+              <span>
+                Explore didn&apos;t load — Check your connection and try again. (HTTP 422 on sort={activeTab})
+              </span>
             </div>
           ) : (
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: '#d1fae5', fontSize: 12.5 }}>
                 <CheckCircle2 size={14} color="#34d399" />
-                <span>24 community cuts rendered cleanly on “{activeTab}” tab.</span>
+                <span>Community gallery loaded cleanly via sort={fixedSort}.</span>
               </div>
               <div style={{ display: 'flex', gap: 6 }}>
                 <span className="badge badge-neutral" style={{ fontSize: 10 }}>

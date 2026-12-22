@@ -222,7 +222,17 @@ export const TimelineCanvas: React.FC<TimelineCanvasProps> = ({
           unlinkedItems.add(id);
         }
         if (f.ruleId === 'TRANSITION_HANDLE_UNDERFLOW') {
-          underflowToItems.add(id);
+          const tr = doc.transitions.find((t) => t.id === f.transitionId);
+          if (tr) {
+            const needHead =
+              tr.alignment === 'center' ? tr.duration / 2 : tr.alignment === 'end' ? tr.duration : 0;
+            const toItem = doc.items[tr.toItemId];
+            if (toItem && toItem.type === 'video' && toItem.sourceIn < needHead) {
+              underflowToItems.add(tr.toItemId);
+            }
+          } else {
+            underflowToItems.add(id);
+          }
         }
       }
       if (f.transitionId) {
@@ -1078,7 +1088,7 @@ export const TimelineCanvas: React.FC<TimelineCanvasProps> = ({
                       style={{
                         position: 'absolute',
                         left: `${pct}%`,
-                        top: 3,
+                        top: 1,
                         bottom: 3,
                         transform: 'translateX(-50%)',
                         zIndex: 21,
@@ -1089,7 +1099,7 @@ export const TimelineCanvas: React.FC<TimelineCanvasProps> = ({
                         display: 'flex',
                         flexDirection: 'column',
                         alignItems: 'center',
-                        justifyContent: 'center',
+                        justifyContent: 'flex-start',
                       }}
                     >
                       <div

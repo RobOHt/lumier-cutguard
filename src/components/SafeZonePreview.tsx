@@ -171,22 +171,6 @@ const SceneBackdrop: React.FC<{ item: VideoTimelineItem; opacity: number }> = ({
             boxShadow: 'inset 0 14px 28px rgba(0,0,0,0.75)',
           }}
         />
-        {/* Subtle shot chip */}
-        <div
-          className="mono"
-          style={{
-            position: 'absolute',
-            top: 8,
-            left: 8,
-            fontSize: 9,
-            padding: '2px 5px',
-            borderRadius: 4,
-            background: 'rgba(9,9,11,0.55)',
-            color: 'rgba(253, 230, 198, 0.72)',
-          }}
-        >
-          V1 · {item.name}
-        </div>
       </div>
     );
   }
@@ -261,21 +245,6 @@ const SceneBackdrop: React.FC<{ item: VideoTimelineItem; opacity: number }> = ({
             borderTop: '2px solid rgba(245, 188, 120, 0.35)',
           }}
         />
-        <div
-          className="mono"
-          style={{
-            position: 'absolute',
-            top: 8,
-            left: 8,
-            fontSize: 9,
-            padding: '2px 5px',
-            borderRadius: 4,
-            background: 'rgba(9,9,11,0.55)',
-            color: 'rgba(253, 230, 198, 0.72)',
-          }}
-        >
-          V1 · {item.name}
-        </div>
       </div>
     );
   }
@@ -290,23 +259,7 @@ const SceneBackdrop: React.FC<{ item: VideoTimelineItem; opacity: number }> = ({
         background:
           'radial-gradient(circle at 50% 34%, #2e294e 0%, #171625 48%, #0b0b10 100%)',
       }}
-    >
-      <div
-        className="mono"
-        style={{
-          position: 'absolute',
-          top: 8,
-          left: 8,
-          fontSize: 9,
-          padding: '2px 5px',
-          borderRadius: 4,
-          background: 'rgba(9,9,11,0.65)',
-          color: 'var(--text-1)',
-        }}
-      >
-        V1 · {item.name}
-      </div>
-    </div>
+    />
   );
 };
 

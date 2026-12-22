@@ -294,7 +294,8 @@ export const RevisionDiffView: React.FC<RevisionDiffViewProps> = ({
                 {toOption.lumierPillSummary}
               </div>
               <div style={{ fontSize: 11.5, color: 'var(--text-2)', lineHeight: 1.45 }}>
-                Collapsed edit pills hide handle underflows, dropped `linkedGroupId` pairs,
+                Collapsed edit pills hide handle underflows, dropped{' '}
+                <code className="mono" style={{ color: 'var(--text-1)' }}>linkedGroupId</code> pairs,
                 clip-split ducking cliffs, and microsecond timing shifts.
               </div>
             </div>
